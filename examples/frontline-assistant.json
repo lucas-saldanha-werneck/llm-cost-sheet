@@ -1,0 +1,18 @@
+{
+  "_note": "EXAMPLE numbers, invented for this demo. Not real prices, not real traffic.",
+  "name": "Example frontline assistant (invented numbers)",
+  "users": 200000,
+  "active_rate": 0.4,
+  "msgs_per_active_user_day": 3,
+  "system_prompt_tokens": 2500,
+  "history_tokens": 1500,
+  "retrieved_chunks": 8,
+  "tokens_per_chunk": 400,
+  "user_tokens": 60,
+  "output_tokens": 350,
+  "cache_hit_rate": 0.8,
+  "price_in_per_m": 3.0,
+  "price_cached_in_per_m": 0.3,
+  "price_out_per_m": 15.0,
+  "currency": "USD"
+}

@@ -1,0 +1,18 @@
+[project]
+name = "llm-cost-sheet"
+version = "0.1.0"
+description = "Monthly cost of an LLM assistant from a scenario file"
+requires-python = ">=3.10"
+
+[project.scripts]
+llm-cost-sheet = "llm_cost_sheet.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
